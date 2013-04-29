@@ -1,6 +1,8 @@
 The brew setup uses a cooler mashtun, a hotwater tun and a boiler, and it is all electric. From a software point of view the different units are controller by "appliances", this includes a controller, as a switch for a heater element, and a sensor, a thermometer.
 
-All controllers and sensors are USB controlled. All USB devices have source code support. The script SETUP will pull down the code if it is not included in the repo.
+All controllers and sensors are USB based, and this is done by design. USB  is well supported, and allows you to use any PC based computer. USB devices enables a modular design, allowing the controller to grow incrementally without having to change hardware. As example, the original design was just a thermostat for the strike water, consisting of a X10 controller and a USB thermometer. 
+
+Many USB devices are well supported with API or source code examples. All the USB devices currently in use have source code support. The script SETUP will pull down the code if it is not included in the repo.
 
 
 #### Appliances
