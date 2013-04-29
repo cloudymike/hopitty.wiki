@@ -1,7 +1,12 @@
 # Hopitty wiki
 
-Hopitty is a fully automated setup for brewing beer. 
+Hopitty is a fully automated setup for brewing beer. This wiki serves as the detailed documentation of the system. 
 
-[Hardware MD](Hardware.md)
-[Hardware noext](Hardware)
-[Hardware Full URL](https://github.com/cloudymike/hopitty/wiki/Hardware)
+
+* [Hardware](Hardware)
+* [Software overview]
+* [Installation](installation)
+* [Running the software](running)
+* [Testing]
+
+
