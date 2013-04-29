@@ -2,7 +2,4 @@ The brew setup uses a cooler mashtun, a hotwater tun and a boiler. Liquid is tra
 
 All controllers and sensors are USB controlled. All USB devices have source code support. The script SETUP will pull down the code if it is not included in the repo.
 
-=== This could be a headline ===
-
-is it?
-
+[Water Heater(https://github.com/cloudymike/hopitty/wiki/Water-Heater)
