@@ -1,0 +1,8 @@
+# FIles to ignore
+
+# editor backup files
+###################
+*~
+
+# Compiled source #
+###################
