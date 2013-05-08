@@ -4,6 +4,8 @@ All controllers and sensors are USB based, and this is done by design. USB  is w
 
 Many USB devices are well supported with API or source code examples. All the USB devices currently in use have source code support. The script SETUP will pull down the code if it is not included in the repo.
 
+Below are some more details of the setup of the hardware. Or you can just go to the [shopping list](shoppinglist)
+
 
 #### Appliances
 Appliances includes a controller and a sensor working together. As example the hot water tun water heater consists of an X10 controller water heat element and a GoIO USB thermometer. The appliance is set with a target temperature and will manage the heater element to ensure that hot water tun has reached the right water temperature. Note that the same controller and sensors could be used by multiple appliances. The brewing requires each appliance to meet it's target before the next step can be taken, as example the strike water will not be pumped into the mash tun before the water heater for the hot water tun has reached it's target temperature. Note that there is also a timer "sensor" that can be used to hold an not do anything, as example during the mashing.
@@ -27,3 +29,5 @@ Sensors
 * GoIO thermometer
 * DigiScale USB scale
 * Timer (though not strictly a sensor)
+
+

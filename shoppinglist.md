@@ -1,0 +1,14 @@
+####Shopping list
+
+ * [endicia DigiWeigh USB Postal Scale](http://www.amazon.com/gp/product/B001QWFP60/ref=oh_details_o03_s00_i00?ie=UTF8&psc=1) $49.99
+ * [Gear Head USB 2.0 7-Port Hub](http://www.amazon.com/gp/product/B004OBZ1XM/ref=oh_details_o01_s00_i00?ie=UTF8&psc=1) $15.99
+ * [Hitec 31311S HS-311 Servo Standard Universal](http://www.amazon.com/gp/product/B0006O3WVE/ref=oh_details_o05_s00_i00?ie=UTF8&psc=1) $10.87
+ * [Winware Professional Aluminum Stock Pots](http://www.amazon.com/gp/product/B001CHJHOA/ref=oh_details_o04_s00_i00?ie=UTF8&psc=1) 	$32.77
+ * [High temperature(100'C) 1.85L/Min (29GPH) mini DC12V. Food grade](http://www.amazon.com/gp/product/B007XHZ25G/ref=oh_details_o07_s00_i00?ie=UTF8&psc=1) $14.95
+ * [Imusa Steamer Pot, Aluminum 32 qt](http://www.amazon.com/gp/product/B0018EAV4M/ref=oh_details_o02_s01_i00?ie=UTF8&psc=1) $23.97
+ * [Micro Maestro 6-channel USB Servo Controller, Pololu](http://www.amazon.com/gp/product/B004G54CHW/ref=oh_details_o09_s01_i00?ie=UTF8&psc=1) $18.95
+ * [Waring Portable Burner](http://www.amazon.com/gp/product/B000I14C7I/ref=oh_details_o00_s01_i00?ie=UTF8&psc=1) $59.00
+ * [Rubbermaid Home Depot 5 gal. Orange Water Cooler](http://www.homedepot.com/p/Rubbermaid-Home-Depot-5-gal-Orange-Water-Cooler-1787500/202821753#.UYoEE55QC0w) $21.97 
+ * [GoTemp USB thermometer](http://www.vernier.com/products/sensors/temperature-sensors/go-temp/) $39.00
+ * [X10 AM466 Appliance Module] (http://www.amazon.com/X10-AM466-Appliance-Module/dp/B00022OCBO/ref=pd_sim_p_1)
+ * [X10 Cm11a Activehome Computer Interface](http://www.smarthome.com/1140/X10-Activehome-CM11A-Computer-Interface-CM11A/p.aspx) better alternative: [CM15A ActiveHome X10 Pro 2-way USB](http://www.amazon.com/CM15A-ActiveHome-X10-Pro-2-way/dp/B0034JYZ8W/ref=pd_sim_e_19) $84.95
