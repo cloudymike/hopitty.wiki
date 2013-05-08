@@ -12,3 +12,9 @@
  * [GoTemp USB thermometer](http://www.vernier.com/products/sensors/temperature-sensors/go-temp/) $39.00
  * [X10 AM466 Appliance Module] (http://www.amazon.com/X10-AM466-Appliance-Module/dp/B00022OCBO/ref=pd_sim_p_1)
  * [X10 Cm11a Activehome Computer Interface](http://www.smarthome.com/1140/X10-Activehome-CM11A-Computer-Interface-CM11A/p.aspx) better alternative: [CM15A ActiveHome X10 Pro 2-way USB](http://www.amazon.com/CM15A-ActiveHome-X10-Pro-2-way/dp/B0034JYZ8W/ref=pd_sim_e_19) $84.95
+ * [1014_2 - PhidgetInterfaceKit 0/0/4](http://www.phidgets.com/products.php?category=9&product_id=1014_2) $60.00
+ * [1/2" NPT SS 2 piece ball valve](http://www.bargainfittings.com/index.php?route=product/product&path=36_57&product_id=62)
+ * [Kent - Female QD x 1/2 NPT](http://www.bargainfittings.com/index.php?route=product/product&path=51_66&product_id=207) $1.99
+ * [Kent - Female QD x 3/8 Barb](http://www.bargainfittings.com/index.php?route=product/product&path=51_66&product_id=209) $1.99
+ * [Kent - MALE QD x 1/2 NPT](http://www.bargainfittings.com/index.php?route=product/product&path=51_66&product_id=212) $2.49
+ * [Camco 02142/02143 1500W 120V Screw-In Water Heater Element - High Watt Density](http://www.amazon.com/Camco-02143-Screw-In-Heater-Element/dp/B0006IX89Q/ref=sr_1_2?ie=UTF8&qid=1368002595&sr=8-2&keywords=120v+water+heater+element) $9.95
