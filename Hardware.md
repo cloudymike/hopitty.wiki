@@ -12,12 +12,13 @@ Below are some more details of the setup of the hardware. Or you can just go to 
 Appliances includes a controller and a sensor working together. As example the hot water tun water heater consists of an X10 controller water heat element and a GoIO USB thermometer. The appliance is set with a target temperature and will manage the heater element to ensure that hot water tun has reached the right water temperature. Note that the same controller and sensors could be used by multiple appliances. The brewing requires each appliance to meet it's target before the next step can be taken, as example the strike water will not be pumped into the mash tun before the water heater for the hot water tun has reached it's target temperature. Note that there is also a timer "sensor" that can be used to hold an not do anything, as example during the mashing.
 
 * [Water heater](https://github.com/cloudymike/hopitty/wiki/Water-Heater)
-* Hot Water Pump
-* Wort Pump
+* Hot Water Pump(HotWaterPump)
+* Wort Pump(HotWaterPump)
 * Boiler
 * Hop dispenser
-* Hot Water Circulation
-* Mash Circulation
+* Hot Water Circulation(WaterCirculation)
+* Mash Circulation(WaterCirculation)
+* Timer, implemented as an appliance
 
 ####Controllers and Sensors
 
@@ -28,8 +29,7 @@ Controllers
 
 Sensors
 * [GoTemp USB thermometer](http://www.vernier.com/products/sensors/temperature-sensors/go-temp/) $39.00
-* DigiScale USB scale
-* Timer (though not strictly a sensor)
-* TemPER thermometer
+* [DigiScale USB scale](http://www.amazon.com/gp/product/B001QWFP60/ref=oh_details_o03_s00_i00?ie=UTF8&psc=1)
+* [TemPER thermometer](http://www.amazon.com/gp/product/B001Z2VPJM/ref=wms_ohs_product?ie=UTF8&psc=1)
 
 
