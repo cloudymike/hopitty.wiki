@@ -4,7 +4,8 @@ All controllers and sensors are USB based, and this is done by design. USB  is w
 
 Many USB devices are well supported with API or source code examples. All the USB devices currently in use have source code support. The script SETUP will pull down the code if it is not included in the repo.
 
-Below are some more details of the setup of the hardware. Or you can just go to the [shopping list](shoppinglist)
+Below are some more details of the setup of the hardware. Or you can just go to the 
+[shopping list](shoppinglist)
 
 
 #### Appliances
@@ -22,12 +23,13 @@ Appliances includes a controller and a sensor working together. As example the h
 
 Controllers
 * X10 switch
-* Phidget pump controller
+* [Phidget pump controller](phidgetPump)
 * Polulo dispenser controller
 
 Sensors
-* GoIO thermometer
+* [GoTemp USB thermometer](http://www.vernier.com/products/sensors/temperature-sensors/go-temp/) $39.00
 * DigiScale USB scale
 * Timer (though not strictly a sensor)
+* TemPER thermometer
 
 
