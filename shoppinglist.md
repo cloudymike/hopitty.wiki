@@ -20,4 +20,5 @@
  * [Camco 02142/02143 1500W 120V Screw-In Water Heater Element - High Watt Density](http://www.amazon.com/Camco-02143-Screw-In-Heater-Element/dp/B0006IX89Q/ref=sr_1_2?ie=UTF8&qid=1368002595&sr=8-2&keywords=120v+water+heater+element) $9.95
  * [Red Dot 2-Gang Universal Weatherproof Electrical Box](http://www.homedepot.com/p/Red-Dot-2-Gang-Universal-Weatherproof-Electrical-Box-S407E/100148917#.Ua7UzJ5QC0w) $13.90
  * [TEMPer USB thermometer](http://www.amazon.com/gp/product/B001Z2VPJM/ref=wms_ohs_product?ie=UTF8&psc=1) $19.95
- 
+ * [Orbit Yard Watering Valve](http://www.homedepot.com/p/Orbit-Yard-Watering-Valve-27987/203019976#.Uf8nNp5QC0w) $15.97
+ * [OSEPP FTDI Breakout Board](http://www.amazon.com/OSEPP-Breakout-Board-Arduino-Compatible/dp/B007JBSSGQ) $14.95

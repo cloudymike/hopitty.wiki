@@ -10,7 +10,7 @@ A project using this switch for a [ bird bath ](http://carnationsoftware.com/wat
 is used as a starting point. Instead of controlling the relay with a timer, we need to add a 
 USB controller.
 
-For the USB controller, a ftdi board, in this case 6997547 OSEPP FTDI BREAKOUT BOARD.
+For the USB controller, a ftdi board, in this case [OSEPP FTDI Breakout Board](http://www.amazon.com/OSEPP-Breakout-Board-Arduino-Compatible/dp/B007JBSSGQ).
 The board is used in bitbang mode as described in this article [Introduction to FTDI bitbang mode](http://hackaday.com/2009/09/22/introduction-to-ftdi-bitbang-mode/)
 
 Unfortunately the output current from the ftdi board is a little too weak to drive the realy so 
@@ -19,5 +19,7 @@ ground worked great.
 
 The article [Introduction to FTDI bitbang mode](http://hackaday.com/2009/09/22/introduction-to-ftdi-bitbang-mode/)
 has a small C-code example that is used to create the program to control the switch, see the directory coolerUSB.
+
+The electronics fits nicely in a 2-gang electric box, a [Red Dot 2-Gang Universal Weatherproof Electrical Box](http://www.homedepot.com/p/Red-Dot-2-Gang-Universal-Weatherproof-Electrical-Box-S407E/100148917#.Ua7UzJ5QC0w) was used.
 
 
