@@ -19,6 +19,7 @@ Appliances includes a controller and a sensor working together. As example the h
 * Hot Water Circulation(WaterCirculation)
 * Mash Circulation(WaterCirculation)
 * Timer, implemented as an appliance
+* Water Cooler
 
 ####Controllers and Sensors
 
@@ -26,6 +27,7 @@ Controllers
 * X10 switch
 * [Phidget pump controller](phidgetPump)
 * Polulo dispenser controller
+* [Orbit Cooling Water Valve] (orbitvalve)
 
 Sensors
 * [GoTemp USB thermometer](http://www.vernier.com/products/sensors/temperature-sensors/go-temp/) $39.00
