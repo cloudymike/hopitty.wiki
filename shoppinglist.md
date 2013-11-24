@@ -1,6 +1,5 @@
 ####Shopping list
 
- * [endicia DigiWeigh USB Postal Scale](http://www.amazon.com/gp/product/B001QWFP60/ref=oh_details_o03_s00_i00?ie=UTF8&psc=1) $49.99
  * [Gear Head USB 2.0 7-Port Hub](http://www.amazon.com/gp/product/B004OBZ1XM/ref=oh_details_o01_s00_i00?ie=UTF8&psc=1) $15.99
  * [Hitec 31311S HS-311 Servo Standard Universal](http://www.amazon.com/gp/product/B0006O3WVE/ref=oh_details_o05_s00_i00?ie=UTF8&psc=1) $10.87
  * [Winware Professional Aluminum Stock Pots](http://www.amazon.com/gp/product/B001CHJHOA/ref=oh_details_o04_s00_i00?ie=UTF8&psc=1) 	$32.77
@@ -22,3 +21,8 @@
  * [TEMPer USB thermometer](http://www.amazon.com/gp/product/B001Z2VPJM/ref=wms_ohs_product?ie=UTF8&psc=1) $19.95
  * [Orbit Yard Watering Valve](http://www.homedepot.com/p/Orbit-Yard-Watering-Valve-27987/203019976#.Uf8nNp5QC0w) $15.97
  * [OSEPP FTDI Breakout Board](http://www.amazon.com/OSEPP-Breakout-Board-Arduino-Compatible/dp/B007JBSSGQ) $14.95
+ * [Power MOSFET](http://www.amazon.com/microtivity-FQP30N06L-N-channel-Logic-MOSFETs/dp/B009LJPG0U/ref=sr_1_2?ie=UTF8)
+ * [SparkFun FTDI Breakout board 5V](http://www.amazon.com/SparkFun-FTDI-Basic-Breakout-5V/dp/B004G4ZID0/ref=sr_1_5?ie=UTF8)
+ * [Geared high torque DC motor with 5RPM](http://www.amazon.com/gp/product/B00858TNN4/ref=oh_details_o05_s00_i00?ie=UTF8&psc=1)
+ * [Amico 17mm Diameter 22mm Length 6 x 6mm Encode Beam Coupling Coupler](http://www.amazon.com/gp/product/B008JBWEQA/ref=oh_details_o05_s00_i01?ie=UTF8&psc=1)
+ * [DYMO Pelouze S100 Digital USB Shipping Scales, 100lb, USB Connect](http://www.amazon.com/gp/product/B0053HCP8K/ref=oh_details_o06_s00_i00?ie=UTF8&psc=1)
