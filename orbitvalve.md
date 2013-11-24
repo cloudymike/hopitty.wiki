@@ -17,9 +17,10 @@ Unfortunately the output current from the ftdi board is a little too weak to dri
 a single transistor stage is required too boost the current. An NPN transistor with collector connected to relay and base to ftdi board and emitter to 
 ground worked great.
 
+For a more details see the [schematic page](https://upverter.com/cloudymike/36ed45baf14c46f8/USBwatervalve/)
+
 The article [Introduction to FTDI bitbang mode](http://hackaday.com/2009/09/22/introduction-to-ftdi-bitbang-mode/)
 has a small C-code example that is used to create the program to control the switch, see the directory coolerUSB.
 
 The electronics fits nicely in a 2-gang electric box, a [Red Dot 2-Gang Universal Weatherproof Electrical Box](http://www.homedepot.com/p/Red-Dot-2-Gang-Universal-Weatherproof-Electrical-Box-S407E/100148917#.Ua7UzJ5QC0w) was used.
-
 
