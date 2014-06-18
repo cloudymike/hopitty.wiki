@@ -18,6 +18,8 @@ The board is used in bitbang mode as described in this article [Introduction to 
 
 ![Mash stirrer controller, with ftdi daughter board](https://farm6.staticflickr.com/5479/14266431419_5a36b90165_n.jpg)
 
+For more details on the design please see the [Upverter project page](https://upverter.com/cloudymike/fab5960a1dcd43eb/FTDI-with-stirrer-driver/)
+
 The article [Introduction to FTDI bitbang mode](http://hackaday.com/2009/09/22/introduction-to-ftdi-bitbang-mode/)
 has a small C-code example that is used to create the program to control the switch, see the directory coolerUSB.
 
