@@ -16,6 +16,8 @@ connected to the control computer.
 For the USB controller, a ftdi board, in this case [Sparkfun FTDI Breakout Board](http://www.amazon.com/OSEPP-Breakout-Board-Arduino-Compatible/dp/B007JBSSGQ).
 The board is used in bitbang mode as described in this article [Introduction to FTDI bitbang mode](http://hackaday.com/2009/09/22/introduction-to-ftdi-bitbang-mode/)
 
+![Mash stirrer controller, with ftdi daughter board](https://www.flickr.com/photos/hakansson/14266431419)
+
 The article [Introduction to FTDI bitbang mode](http://hackaday.com/2009/09/22/introduction-to-ftdi-bitbang-mode/)
 has a small C-code example that is used to create the program to control the switch, see the directory coolerUSB.
 
