@@ -9,4 +9,5 @@ For these appliances there are no sensors, they are either on or off for the who
 stage. Typically they are used in conjunction with a timer appliance.
 
 The water circulation pump and the hot water pump are mounted together with a T-junction as the picture below.
+
 ![](https://github.com/cloudymike/cloudymike.github.io/blob/master/pictures/IMG_1827.jpg?raw=true)
