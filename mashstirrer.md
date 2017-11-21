@@ -7,6 +7,7 @@ to the control computer.
 The motor is a [geared high torque DC motor with 5RPM](http://www.amazon.com/gp/product/B00858TNN4/ref=oh_details_o05_s00_i00?ie=UTF8&psc=1),
 that is stirring the mash all through the mash cycle. The "dough hook" made from a 6mm aluminum rod is connected
 with a [coupler]([geared high torque DC motor with 5RPM](http://www.amazon.com/gp/product/B00858TNN4/ref=oh_details_o05_s00_i00?ie=UTF8&psc=1)).
+![](https://github.com/cloudymike/cloudymike.github.io/blob/master/pictures/IMG_1824.jpg?raw=true)
 
 For the electronics, the basic idea is based on this article on 
 [controlling high power loads with an Arduino](http://bildr.org/2012/03/rfp30n06le-arduino/).
