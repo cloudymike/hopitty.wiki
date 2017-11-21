@@ -11,3 +11,7 @@ are running the weight is checked until the right amount of liquid is added or r
 
 The water pump and the wort pump should not be run at the same time as the measuring of 
 the weight would not work.
+
+The water circulation pump and the hot water pump are mounted together with a T-junction as the picture below.
+
+![](https://github.com/cloudymike/cloudymike.github.io/blob/master/pictures/IMG_1827.jpg?raw=true)
