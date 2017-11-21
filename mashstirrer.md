@@ -1,4 +1,3 @@
-####Mash dough hook
 
 The mash stirrer is a aluminum rod bent to a dough hook and connected to a low RPM 12V motor.
 The motor is controlled by a power MOSFET, driven by an FTDI USB/UART chip, and the USB is connected
