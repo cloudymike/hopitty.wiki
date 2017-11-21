@@ -23,4 +23,3 @@ and only one pump is running at a time (software controlled).
 
 The controller board is mounted in a 
 [2-Gang Weatherproof Electrical Box](http://www.homedepot.com/p/Red-Dot-2-Gang-Universal-Weatherproof-Electrical-Box-S407E/100148917#.Ua7UzJ5QC0w).
-The pumps are mounted on the outside of the same box.
